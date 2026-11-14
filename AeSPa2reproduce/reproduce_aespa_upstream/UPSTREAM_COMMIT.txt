@@ -1,0 +1,7 @@
+Repository: https://github.com/zj-zhan/reproduce_aespa
+Commit: 11dfeec552856f0c93126a436e2d5908a15b553b
+
+Core reconstruction and evaluation files are unchanged from this commit.
+Only server paths/logical GPU configs for fastMRI knee and Stanford2D were
+added or adjusted, and optional full-dataset sharding/merge helpers were added
+beside the upstream code.
